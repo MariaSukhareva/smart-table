@@ -27,7 +27,7 @@ export function initFiltering(elements, indexes) {
         }
 
         // @todo: #4.5 — отфильтровать данные используя компаратор
-        const compare = createComparison(["skipEmptyTargetValues"], );
+        const compare = createComparison(defaultRules);
 
         return data.filter(row => compare(row, state));
     }
